@@ -2,10 +2,9 @@
 layout: cv
 title: CV
 permalink: /cv/
+published: false
 ---
 # Curriculum Vitae
-
-[Download my CV]({{ "/assets/CV.pdf" | relative_url }}) in PDF format.
 
 
 ---
@@ -57,4 +56,3 @@ One or two sentences: what you are studying, and what you are looking for next.
 
 ## References
 Available upon request.
-
