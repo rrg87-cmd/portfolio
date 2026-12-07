@@ -9,9 +9,6 @@ image: /assets/images/ac-unit-diagram.jpeg
 imagealt: Simplified diagram of an automobile's AC unit, similar to the one used in the problem
 ---
 
-> 📄 **Example page.** Replace all of it with your own project. The Latin text below is
-> filler, here to show what a finished page looks like.
-
 The complete thermodynamics project calculations and results are available in the PDF below.
 
 [**View Thermodynamics Portfolio Project (PDF)**](/assets/Thermodynamics%20Portfolio%20Project.pdf)
