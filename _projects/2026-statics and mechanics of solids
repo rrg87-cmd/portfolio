@@ -34,12 +34,13 @@ The complete statics project calculations are available in the PDF below.
 </p>
 
 
-## Conclusion
+<h2>Conclusion</h2>
 
-Upon inputing the equations derived from my truss diagram and shown in my work pdf into the
-Google Sheet, I added constant values for different materials found in the course textbook
-into the highlighted red table. My results are highlighted in the green row of the spreadsheet.
-I recommend using the Aluminium Alloy 2014-T6 for my bridge as it has the lowest required 
-weight that satisfies the saftey requirement.
-
+<p style="margin-bottom: 40px;">
+  Upon inputting the equations derived from my truss diagram and shown in my work PDF into the
+  Google Sheet, I added constant values for different materials found in the course textbook
+  into the highlighted red table. My results are highlighted in the green row of the spreadsheet.
+  I recommend using Aluminium Alloy 2014-T6 for my bridge as it has the lowest required
+  weight that satisfies the safety requirement.
+</p>
 
