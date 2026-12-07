@@ -9,6 +9,17 @@ image: /assets/images/truss-diagram.jpeg
 imagealt: Diagram of the truss used in the problem
 ---
 
+html, body {
+  overflow-x: hidden;
+}
+
+iframe {
+  display: block;
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
 The complete statics project calculations are available in the PDF below.
 
 
@@ -31,6 +42,6 @@ The complete statics project calculations are available in the PDF below.
   src=https://docs.google.com/spreadsheets/d/1A3XTBaWWKExImFdR1dY6BnhQvK25EZiVfjwrA-QH220/edit?usp=sharing
   width="100%"
   height="700px"
-  style="border: 1px solid #ccc; border-radius: 4px; margin-top: 20px;"
+  style="margin-top: 20px;"
   title="Statics Project Google Sheet">
 </iframe>
