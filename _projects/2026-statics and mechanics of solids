@@ -13,7 +13,7 @@ The complete statics project calculations are available in the PDF below.
 
 
 <iframe
-  src="/assets/Statics%20Portfolio%20Project.pdf"
+  src= /assets/Statics%20Portfolio%20Project.pdf
   width="100%"
   height="700px"
   style="border: 1px solid #ccc; border-radius: 4px; margin-top: 20px;"
