@@ -3,7 +3,7 @@ layout: project
 title: Thermodynamics
 description: Automobile AC Unit
 technologies:
-  - N/A
+  - Pen, Paper, Property Tables and a Calculator
 featured: false   # change to true to always show this project on your home page
 image: /assets/images/ac-unit-diagram.jpeg
 imagealt: Simplified diagram of an automobile's AC unit, similar to the one used in the problem
